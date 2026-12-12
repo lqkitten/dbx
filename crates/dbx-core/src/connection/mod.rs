@@ -462,6 +462,7 @@ macro_rules! agent_connection_pool_database_type {
             | DatabaseType::Highgo
             | DatabaseType::Uxdb
             | DatabaseType::Gbase8c
+            | DatabaseType::Ograc
             | DatabaseType::Vastbase
             | DatabaseType::Goldendb
             | DatabaseType::Databend

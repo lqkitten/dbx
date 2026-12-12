@@ -3410,7 +3410,7 @@ fn keeps_literal_backslashes(database_type: Option<DatabaseType>) -> bool {
                 | DatabaseType::Highgo
                 | DatabaseType::Uxdb
                 | DatabaseType::Vastbase
-                | DatabaseType::Gbase8c
+                | DatabaseType::Gbase8c | DatabaseType::Ograc
                 | DatabaseType::Kwdb
         )
     )
@@ -5251,7 +5251,7 @@ fn is_postgres_like_pattern_database(database_type: Option<DatabaseType>) -> boo
                 | DatabaseType::Highgo
                 | DatabaseType::Uxdb
                 | DatabaseType::Vastbase
-                | DatabaseType::Gbase8c
+                | DatabaseType::Gbase8c | DatabaseType::Ograc
                 | DatabaseType::OpenGauss
         )
     )
@@ -5461,7 +5461,7 @@ fn uses_keyless_row_predicate(database_type: Option<DatabaseType>) -> bool {
                 | DatabaseType::Kingbase
                 | DatabaseType::Highgo
                 | DatabaseType::Uxdb
-                | DatabaseType::Gbase8c
+                | DatabaseType::Gbase8c | DatabaseType::Ograc
                 | DatabaseType::Vastbase
                 | DatabaseType::Goldendb
                 | DatabaseType::Yashandb
